@@ -53,7 +53,7 @@ And for my `AddtionalDataRegistrationService` service class, the `append` method
 
 - Once Feature is enabled on `production`, after a while (eg 2 weeks), you need to get rid of the devFlag check (to keep it clean)
 - You can also do devFlag check when registering routes, to ensure other people won't access it.
-
+- When adding a new flag, remember to add for ALL ENV (local, testing, staging, uat?, production)
 
 ## Conclusion
 
